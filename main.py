@@ -1,30 +1,56 @@
 import argparse
+import os
 from src.analyzer import CodeAnalyzer
 from src.linter import CodeLinter
 
 def main():
     parser = argparse.ArgumentParser(description="AI-Powered Code Reviewer")
-    parser.add_argument("--file", type=str, required=True, help="Path to the code file to review")
+    parser.add_argument("--file", type=str, help="Path to the code file to review")
+    parser.add_argument("--directory", type=str, help="Path to the directory containing code files to review")
     parser.add_argument("--config", type=str, default="config/default.yaml", help="Path to the configuration file")
     args = parser.parse_args()
 
     analyzer = CodeAnalyzer(args.config)
     linter = CodeLinter(args.config)
 
-    with open(args.file, "r") as f:
-        code = f.read()
+    if args.file:
+        files_to_review = [args.file]
+    elif args.directory:
+        files_to_review = []
+        for root, _, files in os.walk(args.directory):
+            for file in files:
+                if file.endswith((".py", ".js", ".java", ".cpp")):
+                    files_to_review.append(os.path.join(root, file))
+    else:
+        print("Error: Please specify either --file or --directory.")
+        return
 
-    print(f"\n--- Analyzing {args.file} ---")
-    analysis_results = analyzer.analyze(code)
-    for result in analysis_results:
-        print(f"[ANALYSIS] {result}")
+    for file_path in files_to_review:
+        try:
+            with open(file_path, "r") as f:
+                code = f.read()
 
-    print(f"\n--- Linting {args.file} ---")
-    lint_results = linter.lint(code)
-    for result in lint_results:
-        print(f"[LINT] {result}")
+            print(f"\n--- Reviewing {file_path} ---")
+            
+            print("\n  --- Analysis Results ---")
+            analysis_results = analyzer.analyze(code)
+            for result in analysis_results:
+                print(f"    [ANALYSIS] {result}")
 
-    print("\nCode review complete.")
+            print("\n  --- Linting Results ---")
+            lint_results = linter.lint(code)
+            for result in lint_results:
+                print(f"    [LINT] {result}")
+
+            print(f"--- Review of {file_path} complete. ---")
+        except FileNotFoundError:
+            print(f"Error: File not found at {file_path}")
+        except Exception as e:
+            print(f"An error occurred while reviewing {file_path}: {e}")
+
+    print("\nAll code reviews complete.")
 
 if __name__ == "__main__":
     main()
+
+# Change on 2023-01-03 10:23:06: feat: Add new feature to improve code analysis accuracy
