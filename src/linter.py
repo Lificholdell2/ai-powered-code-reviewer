@@ -1,24 +1,91 @@
 import yaml
+import re
 
 class CodeLinter:
+    """
+    Performs static code linting based on predefined style guides and custom rules.
+    """
     def __init__(self, config_path):
-        with open(config_path, 'r') as f:
-            self.config = yaml.safe_load(f)
-        self.style_guide = self.config.get('style_guide', 'PEP8')
+        """
+        Initializes the CodeLinter with configuration from a YAML file.
 
-    def lint(self, code):
+        Args:
+            config_path (str): Path to the configuration YAML file.
+        """
+        try:
+            with open(config_path, 'r') as f:
+                self.config = yaml.safe_load(f)
+        except FileNotFoundError:
+            print(f"Error: Configuration file not found at {config_path}")
+            self.config = {}
+
+        self.style_guide = self.config.get('style_guide', 'PEP8')
+        self.max_line_length = self.config.get('max_line_length', 80)
+        self.indentation_type = self.config.get('indentation_type', 'spaces')
+        self.indentation_size = self.config.get('indentation_size', 4)
+
+    def lint(self, code: str) -> list[str]:
+        """
+        Lints the provided code string against configured style rules.
+
+        Args:
+            code (str): The source code to lint.
+
+        Returns:
+            list[str]: A list of detected linting issues.
+        """
         lint_results = []
         lines = code.split('\n')
+
         for i, line in enumerate(lines):
-            # Example linting rules
-            if len(line) > 80 and self.style_guide == 'PEP8':
-                lint_results.append(f"Line {i+1}: Line too long ({len(line)} > 80 characters).")
-            if "  " in line and self.style_guide == 'PEP8':
-                lint_results.append(f"Line {i+1}: Found multiple spaces. Use tabs or single spaces consistently.")
+            line_num = i + 1
+            # Check for line length
+            if len(line) > self.max_line_length:
+                lint_results.append(f"Line {line_num}: Line too long ({len(line)} > {self.max_line_length} characters).")
+
+            # Check for trailing whitespace
             if line.endswith(' '):
-                lint_results.append(f"Line {i+1}: Trailing whitespace found.")
-        
+                lint_results.append(f"Line {line_num}: Trailing whitespace found.")
+
+            # Check for mixed indentation or incorrect indentation size
+            if line.strip(): # Only check non-empty lines
+                leading_whitespace = re.match(r'^(\s*)', line).group(1)
+                if self.indentation_type == 'spaces':
+                    if '\t' in leading_whitespace:
+                        lint_results.append(f"Line {line_num}: Mixed indentation (tabs and spaces).")
+                    if len(leading_whitespace) % self.indentation_size != 0:
+                        lint_results.append(f"Line {line_num}: Incorrect indentation size. Expected multiple of {self.indentation_size}.")
+                elif self.indentation_type == 'tabs':
+                    if ' ' in leading_whitespace:
+                        lint_results.append(f"Line {line_num}: Mixed indentation (tabs and spaces).")
+
+            # Check for multiple statements on one line (simple check)
+            if ';' in line.strip() and not line.strip().startswith('#'):
+                lint_results.append(f"Line {line_num}: Multiple statements on one line detected. Consider splitting.")
+
         if not lint_results:
             lint_results.append("No linting issues found.")
             
         return lint_results
+
+if __name__ == "__main__":
+    # Example usage for testing
+    sample_code = """
+def example_function(arg1, arg2):
+    if arg1 > 0: print("Positive"); x = 1
+    else:
+        # This line is intentionally long to trigger a warning about line length.
+        print("Negative or Zero. This is a very long message that should exceed the maximum line length of 80 characters.")
+    return arg1 + arg2
+
+class MyClass:
+\tdef __init__(self):
+\t\tself.value = 0
+
+"""
+    linter = CodeLinter("config/default.yaml")
+    results = linter.lint(sample_code)
+    for res in results:
+        print(res)
+
+# Change on 2023-01-04 10:20:22: refactor: Optimize performance of core analysis functions
