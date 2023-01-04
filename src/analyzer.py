@@ -1,26 +1,119 @@
 import yaml
+import re
 from src.models.code_model import CodeModel
 
 class CodeAnalyzer:
+    """
+    Analyzes code for potential issues, best practice violations, and security concerns
+    using a combination of rule-based checks and an AI model.
+    """
     def __init__(self, config_path):
-        with open(config_path, 'r') as f:
-            self.config = yaml.safe_load(f)
-        self.model = CodeModel(self.config['model_path'])
+        """
+        Initializes the CodeAnalyzer with configuration from a YAML file.
 
-    def analyze(self, code):
-        # Simulate AI analysis
-        analysis_results = []
-        if "TODO" in code:
-            analysis_results.append("Found TODO comment. Consider addressing it.")
-        if "FIXME" in code:
-            analysis_results.append("Found FIXME comment. Prioritize fixing this.")
+        Args:
+            config_path (str): Path to the configuration YAML file.
+        """
+        try:
+            with open(config_path, 'r') as f:
+                self.config = yaml.safe_load(f)
+        except FileNotFoundError:
+            print(f"Error: Configuration file not found at {config_path}")
+            self.config = {}
         
-        # More sophisticated analysis using the loaded model
-        model_feedback = self.model.predict(code)
-        if model_feedback:
-            analysis_results.append(f"AI Model Feedback: {model_feedback}")
-            
+        self.ai_model = None
+        if 'model_path' in self.config and self.config['model_path']:
+            try:
+                self.ai_model = CodeModel(self.config['model_path'])
+            except Exception as e:
+                print(f"Warning: Could not load AI model from {self.config['model_path']}: {e}")
+
+        self.custom_rules = self.config.get('custom_rules', [])
+
+    def analyze(self, code: str) -> list[str]:
+        """
+        Performs a comprehensive analysis of the provided code string.
+
+        Args:
+            code (str): The source code to analyze.
+
+        Returns:
+            list[str]: A list of detected issues and recommendations.
+        """
+        analysis_results = []
+
+        # Rule-based checks
+        analysis_results.extend(self._run_static_checks(code))
+        analysis_results.extend(self._run_custom_rules(code))
+
+        # AI model-based analysis
+        if self.ai_model:
+            model_feedback = self.ai_model.predict(code)
+            if model_feedback:
+                analysis_results.append(f"[AI Model] {model_feedback}")
+        else:
+            analysis_results.append("[INFO] AI model not loaded. Analysis limited to static rules.")
+
         if not analysis_results:
-            analysis_results.append("No major issues found by AI analysis.")
+            analysis_results.append("No significant issues found by analyzer.")
             
         return analysis_results
+
+    def _run_static_checks(self, code: str) -> list[str]:
+        """
+        Runs predefined static analysis checks on the code.
+        """
+        static_issues = []
+        lines = code.split('\n')
+
+        # Check for common anti-patterns or keywords
+        if re.search(r'eval\(', code):
+            static_issues.append("Potential security risk: `eval()` function detected.")
+        if re.search(r'import os', code) and re.search(r'os\.system', code):
+            static_issues.append("Security warning: `os.system` call detected. Consider safer alternatives.")
+        if re.search(r'print\(', code) and len(lines) > 50: # Simple heuristic for debugging prints in larger files
+            static_issues.append("Consider removing `print()` statements from production code.")
+        
+        # Check for unhandled exceptions (basic)
+        if re.search(r'try:', code) and not re.search(r'except', code):
+            static_issues.append("Potential unhandled exception: `try` block without `except`.")
+
+        return static_issues
+
+    def _run_custom_rules(self, code: str) -> list[str]:
+        """
+        Applies custom rules defined in the configuration.
+        """
+        custom_issues = []
+        for rule in self.custom_rules:
+            pattern = rule.get('pattern')
+            message = rule.get('message', 'Custom rule violation detected.')
+            if pattern and re.search(pattern, code):
+                custom_issues.append(f"[Custom Rule] {message} (Pattern: {pattern})")
+        return custom_issues
+
+if __name__ == "__main__":
+    # Example usage for testing
+    sample_code = """
+def calculate_sum(a, b):
+    # TODO: Add error handling
+    result = a + b
+    print(f"Sum: {result}")
+    return result
+
+def dangerous_function(command):
+    import os
+    os.system(command)
+
+try:
+    x = 1 / 0
+except:
+    pass # FIXME: Handle this exception properly
+
+"""
+    analyzer = CodeAnalyzer("config/default.yaml")
+    results = analyzer.analyze(sample_code)
+    for res in results:
+        print(res)
+
+# Change on 2023-01-04 09:18:13: docs: Expand README with detailed usage examples
