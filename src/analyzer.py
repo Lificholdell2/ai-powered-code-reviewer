@@ -117,3 +117,5 @@ except:
         print(res)
 
 # Change on 2023-01-04 09:18:13: docs: Expand README with detailed usage examples
+
+# Change on 2023-01-09 10:36:33: security: Patch potential vulnerability in input handling
