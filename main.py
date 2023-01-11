@@ -58,3 +58,5 @@ if __name__ == "__main__":
 # Change on 2023-01-05 12:42:17: fix: Resolve critical bug in linting logic
 
 # Change on 2023-01-09 15:42:03: feat: Introduce support for new programming language syntax
+
+# Change on 2023-01-11 17:46:38: docs: Update inline comments and docstrings for clarity
