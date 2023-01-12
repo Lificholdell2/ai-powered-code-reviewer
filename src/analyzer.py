@@ -119,3 +119,5 @@ except:
 # Change on 2023-01-04 09:18:13: docs: Expand README with detailed usage examples
 
 # Change on 2023-01-09 10:36:33: security: Patch potential vulnerability in input handling
+
+# Change on 2023-01-12 14:26:37: security: Patch potential vulnerability in input handling
