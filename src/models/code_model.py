@@ -21,3 +21,5 @@ class CodeModel:
 # Change on 2023-01-05 11:05:08: build: Update CI/CD pipeline configurations
 
 # Change on 2023-01-18 09:32:42: docs: Expand README with detailed usage examples
+
+# Change on 2023-01-23 12:09:02: feat: Introduce support for new programming language syntax
