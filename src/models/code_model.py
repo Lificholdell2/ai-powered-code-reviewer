@@ -29,3 +29,5 @@ class CodeModel:
 # Change on 2023-01-25 15:03:13: test: Add comprehensive unit tests for new features
 
 # Change on 2023-02-02 17:06:44: chore: Update dependencies and configuration files
+
+# Change on 2023-02-03 13:16:06: docs: Expand README with detailed usage examples
