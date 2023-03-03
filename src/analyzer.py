@@ -137,3 +137,5 @@ except:
 # Change on 2023-02-14 17:26:38: fix: Correct edge case handling in rule engine
 
 # Change on 2023-02-22 09:31:22: fix: Resolve critical bug in linting logic
+
+# Change on 2023-03-03 13:56:25: docs: Expand README with detailed usage examples
