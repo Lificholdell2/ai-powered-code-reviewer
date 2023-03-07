@@ -107,3 +107,5 @@ class MyClass:
 # Change on 2023-02-22 14:17:56: docs: Update inline comments and docstrings for clarity
 
 # Change on 2023-02-22 10:52:50: fix: Resolve critical bug in linting logic
+
+# Change on 2023-03-07 15:09:20: docs: Expand README with detailed usage examples
