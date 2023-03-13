@@ -53,3 +53,5 @@ class CodeModel:
 # Change on 2023-03-06 15:04:25: refactor: Modularize complex components for better maintainability
 
 # Change on 2023-03-10 13:28:30: docs: Update inline comments and docstrings for clarity
+
+# Change on 2023-03-13 12:45:59: docs: Expand README with detailed usage examples
