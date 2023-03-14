@@ -147,3 +147,5 @@ except:
 # Change on 2023-03-10 12:38:10: refactor: Modularize complex components for better maintainability
 
 # Change on 2023-03-10 12:20:27: refactor: Modularize complex components for better maintainability
+
+# Change on 2023-03-14 13:13:16: docs: Update inline comments and docstrings for clarity
