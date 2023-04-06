@@ -125,3 +125,5 @@ class MyClass:
 # Change on 2023-03-31 12:14:13: feat: Introduce support for new programming language syntax
 
 # Change on 2023-03-31 09:57:50: fix: Resolve critical bug in linting logic
+
+# Change on 2023-04-06 11:42:14: docs: Expand README with detailed usage examples
