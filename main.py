@@ -106,3 +106,5 @@ if __name__ == "__main__":
 # Change on 2023-03-27 11:54:20: chore: Update dependencies and configuration files
 
 # Change on 2023-04-03 17:38:03: build: Update CI/CD pipeline configurations
+
+# Change on 2023-04-06 14:14:47: chore: Clean up temporary files and unused assets
