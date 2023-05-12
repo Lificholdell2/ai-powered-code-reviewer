@@ -89,3 +89,5 @@ class CodeModel:
 # Change on 2023-05-05 16:18:10: test: Add comprehensive unit tests for new features
 
 # Change on 2023-05-10 11:00:22: refactor: Modularize complex components for better maintainability
+
+# Change on 2023-05-12 14:37:21: docs: Expand README with detailed usage examples
