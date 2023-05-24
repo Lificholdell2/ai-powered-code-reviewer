@@ -179,3 +179,5 @@ except:
 # Change on 2023-05-08 09:47:14: refactor: Optimize performance of core analysis functions
 
 # Change on 2023-05-19 11:50:30: feat: Add new feature to improve code analysis accuracy
+
+# Change on 2023-05-24 17:57:16: docs: Update inline comments and docstrings for clarity
