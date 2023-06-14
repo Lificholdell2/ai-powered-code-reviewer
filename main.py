@@ -136,3 +136,5 @@ if __name__ == "__main__":
 # Change on 2023-06-14 13:22:00: fix: Resolve critical bug in linting logic
 
 # Change on 2023-06-14 14:11:47: style: Apply consistent code formatting across the project
+
+# Change on 2023-06-14 16:27:02: docs: Update inline comments and docstrings for clarity
