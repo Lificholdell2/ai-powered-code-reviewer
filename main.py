@@ -180,3 +180,5 @@ if __name__ == "__main__":
 # Change on 2023-08-11 15:48:14: fix: Resolve critical bug in linting logic
 
 # Change on 2023-08-16 17:52:31: docs: Expand README with detailed usage examples
+
+# Change on 2023-08-18 11:28:52: docs: Update inline comments and docstrings for clarity
