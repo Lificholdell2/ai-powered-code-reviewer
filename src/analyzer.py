@@ -221,3 +221,5 @@ except:
 # Change on 2023-10-05 10:34:32: refactor: Optimize performance of core analysis functions
 
 # Change on 2023-10-09 12:32:33: security: Patch potential vulnerability in input handling
+
+# Change on 2023-10-11 13:53:51: docs: Expand README with detailed usage examples
