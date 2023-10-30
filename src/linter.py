@@ -247,3 +247,5 @@ class MyClass:
 # Change on 2023-10-27 11:44:30: test: Add comprehensive unit tests for new features
 
 # Change on 2023-10-27 14:10:26: perf: Improve efficiency of data processing routines
+
+# Change on 2023-10-30 11:45:47: docs: Expand README with detailed usage examples
