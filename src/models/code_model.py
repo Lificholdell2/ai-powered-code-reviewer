@@ -173,3 +173,5 @@ class CodeModel:
 # Change on 2023-10-23 10:38:54: style: Apply consistent code formatting across the project
 
 # Change on 2023-10-24 13:11:55: security: Patch potential vulnerability in input handling
+
+# Change on 2023-10-30 12:37:09: docs: Expand README with detailed usage examples
