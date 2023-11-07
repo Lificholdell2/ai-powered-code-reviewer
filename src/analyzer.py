@@ -235,3 +235,5 @@ except:
 # Change on 2023-10-23 09:57:19: fix: Correct edge case handling in rule engine
 
 # Change on 2023-11-02 13:36:26: feat: Add new feature to improve code analysis accuracy
+
+# Change on 2023-11-07 11:31:03: docs: Expand README with detailed usage examples
