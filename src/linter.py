@@ -251,3 +251,5 @@ class MyClass:
 # Change on 2023-10-30 11:45:47: docs: Expand README with detailed usage examples
 
 # Change on 2023-11-09 15:07:55: build: Update CI/CD pipeline configurations
+
+# Change on 2023-11-10 16:56:59: fix: Correct edge case handling in rule engine
