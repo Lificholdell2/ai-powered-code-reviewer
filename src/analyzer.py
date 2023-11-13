@@ -239,3 +239,5 @@ except:
 # Change on 2023-11-07 11:31:03: docs: Expand README with detailed usage examples
 
 # Change on 2023-11-10 15:36:26: build: Update CI/CD pipeline configurations
+
+# Change on 2023-11-13 15:31:12: chore: Clean up temporary files and unused assets
