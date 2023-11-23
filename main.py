@@ -218,3 +218,5 @@ if __name__ == "__main__":
 # Change on 2023-11-22 10:21:10: feat: Introduce support for new programming language syntax
 
 # Change on 2023-11-23 13:05:06: feat: Introduce support for new programming language syntax
+
+# Change on 2023-11-23 10:31:42: docs: Expand README with detailed usage examples
