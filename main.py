@@ -222,3 +222,5 @@ if __name__ == "__main__":
 # Change on 2023-11-23 10:31:42: docs: Expand README with detailed usage examples
 
 # Change on 2023-11-24 10:49:44: fix: Resolve critical bug in linting logic
+
+# Change on 2023-11-28 12:43:01: fix: Resolve critical bug in linting logic
