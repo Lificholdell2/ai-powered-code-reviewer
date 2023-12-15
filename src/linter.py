@@ -265,3 +265,5 @@ class MyClass:
 # Change on 2023-12-14 15:59:58: refactor: Optimize performance of core analysis functions
 
 # Change on 2023-12-15 14:22:21: style: Apply consistent code formatting across the project
+
+# Change on 2023-12-15 13:43:45: docs: Expand README with detailed usage examples
