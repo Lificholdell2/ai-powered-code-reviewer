@@ -265,3 +265,5 @@ except:
 # Change on 2023-12-19 13:02:51: security: Patch potential vulnerability in input handling
 
 # Change on 2023-12-20 16:23:09: fix: Resolve critical bug in linting logic
+
+# Change on 2023-12-20 13:21:07: docs: Update inline comments and docstrings for clarity
