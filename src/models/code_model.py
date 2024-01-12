@@ -209,3 +209,5 @@ class CodeModel:
 # Change on 2024-01-10 13:09:15: chore: Clean up temporary files and unused assets
 
 # Change on 2024-01-12 09:57:14: feat: Introduce support for new programming language syntax
+
+# Change on 2024-01-12 17:43:21: docs: Expand README with detailed usage examples
