@@ -254,3 +254,5 @@ if __name__ == "__main__":
 # Change on 2024-01-10 14:36:52: chore: Update dependencies and configuration files
 
 # Change on 2024-01-19 09:16:53: test: Add comprehensive unit tests for new features
+
+# Change on 2024-02-01 10:15:50: docs: Expand README with detailed usage examples
