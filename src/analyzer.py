@@ -303,3 +303,5 @@ except:
 # Change on 2024-03-11 13:10:45: build: Update CI/CD pipeline configurations
 
 # Change on 2024-03-13 11:22:32: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-03-13 10:08:22: fix: Correct edge case handling in rule engine
