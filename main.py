@@ -286,3 +286,5 @@ if __name__ == "__main__":
 # Change on 2024-03-11 13:04:37: refactor: Modularize complex components for better maintainability
 
 # Change on 2024-03-18 13:12:46: refactor: Modularize complex components for better maintainability
+
+# Change on 2024-03-21 10:25:36: docs: Update inline comments and docstrings for clarity
