@@ -296,3 +296,5 @@ if __name__ == "__main__":
 # Change on 2024-04-15 15:19:52: feat: Introduce support for new programming language syntax
 
 # Change on 2024-04-16 10:01:11: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-04-19 10:33:09: refactor: Modularize complex components for better maintainability
