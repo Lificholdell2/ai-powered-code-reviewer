@@ -327,3 +327,5 @@ except:
 # Change on 2024-04-18 15:23:31: chore: Update dependencies and configuration files
 
 # Change on 2024-04-19 09:18:12: feat: Introduce support for new programming language syntax
+
+# Change on 2024-04-22 12:50:23: docs: Expand README with detailed usage examples
