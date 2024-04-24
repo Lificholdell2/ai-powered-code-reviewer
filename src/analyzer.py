@@ -329,3 +329,5 @@ except:
 # Change on 2024-04-19 09:18:12: feat: Introduce support for new programming language syntax
 
 # Change on 2024-04-22 12:50:23: docs: Expand README with detailed usage examples
+
+# Change on 2024-04-24 09:11:31: style: Apply consistent code formatting across the project
