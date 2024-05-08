@@ -335,3 +335,5 @@ except:
 # Change on 2024-04-24 14:27:38: fix: Correct edge case handling in rule engine
 
 # Change on 2024-04-25 11:37:40: docs: Expand README with detailed usage examples
+
+# Change on 2024-05-08 13:48:33: feat: Introduce support for new programming language syntax
