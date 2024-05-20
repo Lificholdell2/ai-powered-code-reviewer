@@ -339,3 +339,5 @@ except:
 # Change on 2024-05-08 13:48:33: feat: Introduce support for new programming language syntax
 
 # Change on 2024-05-09 13:00:57: chore: Clean up temporary files and unused assets
+
+# Change on 2024-05-20 13:22:01: fix: Correct edge case handling in rule engine
