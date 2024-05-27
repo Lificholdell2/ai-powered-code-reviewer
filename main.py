@@ -310,3 +310,5 @@ if __name__ == "__main__":
 # Change on 2024-05-13 13:33:08: fix: Correct edge case handling in rule engine
 
 # Change on 2024-05-21 16:39:10: chore: Update dependencies and configuration files
+
+# Change on 2024-05-27 14:33:52: docs: Expand README with detailed usage examples
