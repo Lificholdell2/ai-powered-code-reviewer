@@ -345,3 +345,5 @@ class MyClass:
 # Change on 2024-05-28 12:02:34: chore: Clean up temporary files and unused assets
 
 # Change on 2024-05-28 09:41:12: chore: Update dependencies and configuration files
+
+# Change on 2024-06-04 09:44:46: docs: Expand README with detailed usage examples
