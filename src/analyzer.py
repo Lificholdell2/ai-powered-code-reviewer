@@ -349,3 +349,5 @@ except:
 # Change on 2024-06-03 14:13:09: security: Patch potential vulnerability in input handling
 
 # Change on 2024-06-10 16:45:20: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-06-19 15:19:42: refactor: Modularize complex components for better maintainability
