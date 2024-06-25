@@ -291,3 +291,5 @@ class CodeModel:
 # Change on 2024-06-19 13:08:19: test: Add comprehensive unit tests for new features
 
 # Change on 2024-06-21 09:26:14: refactor: Optimize performance of core analysis functions
+
+# Change on 2024-06-25 15:06:21: docs: Expand README with detailed usage examples
