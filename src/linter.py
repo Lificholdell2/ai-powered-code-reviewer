@@ -355,3 +355,5 @@ class MyClass:
 # Change on 2024-06-19 14:37:19: chore: Update dependencies and configuration files
 
 # Change on 2024-06-21 14:04:02: feat: Add new feature to improve code analysis accuracy
+
+# Change on 2024-06-26 09:49:44: docs: Expand README with detailed usage examples
