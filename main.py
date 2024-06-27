@@ -322,3 +322,5 @@ if __name__ == "__main__":
 # Change on 2024-06-07 11:53:11: docs: Update inline comments and docstrings for clarity
 
 # Change on 2024-06-14 14:09:41: test: Add comprehensive unit tests for new features
+
+# Change on 2024-06-27 13:39:09: refactor: Modularize complex components for better maintainability
