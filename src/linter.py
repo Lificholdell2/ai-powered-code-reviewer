@@ -357,3 +357,5 @@ class MyClass:
 # Change on 2024-06-21 14:04:02: feat: Add new feature to improve code analysis accuracy
 
 # Change on 2024-06-26 09:49:44: docs: Expand README with detailed usage examples
+
+# Change on 2024-06-28 11:21:03: docs: Update inline comments and docstrings for clarity
