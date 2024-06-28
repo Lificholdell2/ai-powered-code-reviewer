@@ -353,3 +353,5 @@ except:
 # Change on 2024-06-19 15:19:42: refactor: Modularize complex components for better maintainability
 
 # Change on 2024-06-21 10:03:03: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-06-28 10:04:28: style: Apply consistent code formatting across the project
