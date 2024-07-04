@@ -330,3 +330,5 @@ if __name__ == "__main__":
 # Change on 2024-06-27 17:24:20: chore: Clean up temporary files and unused assets
 
 # Change on 2024-06-28 14:20:18: test: Add comprehensive unit tests for new features
+
+# Change on 2024-07-04 13:57:49: docs: Expand README with detailed usage examples
