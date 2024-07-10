@@ -299,3 +299,5 @@ class CodeModel:
 # Change on 2024-06-25 09:52:21: build: Update CI/CD pipeline configurations
 
 # Change on 2024-07-02 13:13:51: fix: Correct edge case handling in rule engine
+
+# Change on 2024-07-10 14:47:08: docs: Expand README with detailed usage examples
