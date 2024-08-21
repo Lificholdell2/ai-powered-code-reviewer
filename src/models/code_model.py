@@ -325,3 +325,5 @@ class CodeModel:
 # Change on 2024-08-19 13:42:35: test: Add comprehensive unit tests for new features
 
 # Change on 2024-08-19 10:19:08: feat: Add new feature to improve code analysis accuracy
+
+# Change on 2024-08-21 12:41:13: docs: Expand README with detailed usage examples
