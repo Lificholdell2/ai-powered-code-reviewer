@@ -393,3 +393,5 @@ class MyClass:
 # Change on 2024-08-26 17:30:09: refactor: Modularize complex components for better maintainability
 
 # Change on 2024-08-27 17:05:04: fix: Resolve critical bug in linting logic
+
+# Change on 2024-08-28 11:10:54: docs: Update inline comments and docstrings for clarity
