@@ -395,3 +395,5 @@ class MyClass:
 # Change on 2024-08-27 17:05:04: fix: Resolve critical bug in linting logic
 
 # Change on 2024-08-28 11:10:54: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-09-06 17:55:59: docs: Expand README with detailed usage examples
