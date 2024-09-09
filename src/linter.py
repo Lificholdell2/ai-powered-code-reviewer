@@ -397,3 +397,5 @@ class MyClass:
 # Change on 2024-08-28 11:10:54: docs: Update inline comments and docstrings for clarity
 
 # Change on 2024-09-06 17:55:59: docs: Expand README with detailed usage examples
+
+# Change on 2024-09-09 16:08:28: docs: Update inline comments and docstrings for clarity
