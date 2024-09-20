@@ -372,3 +372,5 @@ if __name__ == "__main__":
 # Change on 2024-09-17 12:40:57: fix: Correct edge case handling in rule engine
 
 # Change on 2024-09-18 16:41:05: fix: Resolve critical bug in linting logic
+
+# Change on 2024-09-20 14:24:29: docs: Expand README with detailed usage examples
