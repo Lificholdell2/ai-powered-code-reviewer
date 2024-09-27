@@ -415,3 +415,5 @@ class MyClass:
 # Change on 2024-09-26 15:24:40: build: Update CI/CD pipeline configurations
 
 # Change on 2024-09-27 14:20:52: fix: Correct edge case handling in rule engine
+
+# Change on 2024-09-27 12:58:56: docs: Expand README with detailed usage examples
