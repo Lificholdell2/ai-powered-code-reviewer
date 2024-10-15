@@ -355,3 +355,5 @@ class CodeModel:
 # Change on 2024-10-10 12:59:22: style: Apply consistent code formatting across the project
 
 # Change on 2024-10-15 10:07:12: refactor: Modularize complex components for better maintainability
+
+# Change on 2024-10-15 13:13:18: docs: Expand README with detailed usage examples
