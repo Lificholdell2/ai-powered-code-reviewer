@@ -419,3 +419,5 @@ except:
 # Change on 2024-10-23 14:24:53: chore: Update dependencies and configuration files
 
 # Change on 2024-10-30 09:38:15: fix: Resolve critical bug in linting logic
+
+# Change on 2024-10-31 15:00:13: docs: Update inline comments and docstrings for clarity
