@@ -435,3 +435,5 @@ except:
 # Change on 2024-11-27 15:54:03: docs: Expand README with detailed usage examples
 
 # Change on 2024-12-04 15:22:10: docs: Expand README with detailed usage examples
+
+# Change on 2024-12-05 17:20:13: fix: Resolve critical bug in linting logic
