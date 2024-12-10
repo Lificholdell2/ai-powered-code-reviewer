@@ -377,3 +377,5 @@ class CodeModel:
 # Change on 2024-11-29 10:38:10: perf: Improve efficiency of data processing routines
 
 # Change on 2024-12-02 17:25:56: security: Patch potential vulnerability in input handling
+
+# Change on 2024-12-10 14:31:56: docs: Expand README with detailed usage examples
