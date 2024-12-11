@@ -463,3 +463,5 @@ class MyClass:
 # Change on 2024-12-10 16:43:42: build: Update CI/CD pipeline configurations
 
 # Change on 2024-12-11 17:00:54: fix: Resolve critical bug in linting logic
+
+# Change on 2024-12-11 09:48:49: docs: Expand README with detailed usage examples
