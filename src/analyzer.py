@@ -437,3 +437,5 @@ except:
 # Change on 2024-12-04 15:22:10: docs: Expand README with detailed usage examples
 
 # Change on 2024-12-05 17:20:13: fix: Resolve critical bug in linting logic
+
+# Change on 2024-12-13 11:11:12: chore: Clean up temporary files and unused assets
