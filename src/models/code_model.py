@@ -389,3 +389,5 @@ class CodeModel:
 # Change on 2024-12-17 16:53:11: build: Update CI/CD pipeline configurations
 
 # Change on 2024-12-17 12:44:39: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-12-24 17:08:47: docs: Expand README with detailed usage examples
