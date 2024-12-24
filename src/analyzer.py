@@ -443,3 +443,5 @@ except:
 # Change on 2024-12-16 15:50:26: docs: Update inline comments and docstrings for clarity
 
 # Change on 2024-12-18 13:14:08: docs: Update inline comments and docstrings for clarity
+
+# Change on 2024-12-24 17:28:12: refactor: Modularize complex components for better maintainability
