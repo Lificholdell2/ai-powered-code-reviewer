@@ -451,3 +451,5 @@ except:
 # Change on 2024-12-25 12:50:25: refactor: Modularize complex components for better maintainability
 
 # Change on 2024-12-27 17:40:57: refactor: Optimize performance of core analysis functions
+
+# Change on 2025-01-02 17:11:35: docs: Expand README with detailed usage examples
