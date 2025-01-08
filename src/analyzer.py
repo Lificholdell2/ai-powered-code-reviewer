@@ -455,3 +455,5 @@ except:
 # Change on 2025-01-02 17:11:35: docs: Expand README with detailed usage examples
 
 # Change on 2025-01-02 16:26:56: chore: Update dependencies and configuration files
+
+# Change on 2025-01-08 11:41:41: refactor: Optimize performance of core analysis functions
