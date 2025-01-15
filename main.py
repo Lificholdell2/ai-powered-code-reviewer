@@ -432,3 +432,5 @@ if __name__ == "__main__":
 # Change on 2025-01-09 12:10:54: security: Patch potential vulnerability in input handling
 
 # Change on 2025-01-15 11:52:57: refactor: Optimize performance of core analysis functions
+
+# Change on 2025-01-15 14:11:46: docs: Expand README with detailed usage examples
