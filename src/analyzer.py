@@ -471,3 +471,5 @@ except:
 # Change on 2025-01-30 10:09:08: feat: Introduce support for new programming language syntax
 
 # Change on 2025-01-31 11:42:53: fix: Correct edge case handling in rule engine
+
+# Change on 2025-02-04 12:59:04: docs: Update inline comments and docstrings for clarity
