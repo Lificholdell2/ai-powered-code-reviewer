@@ -462,3 +462,5 @@ if __name__ == "__main__":
 # Change on 2025-02-18 12:48:50: docs: Expand README with detailed usage examples
 
 # Change on 2025-02-19 13:06:30: refactor: Optimize performance of core analysis functions
+
+# Change on 2025-02-21 17:53:26: refactor: Modularize complex components for better maintainability
