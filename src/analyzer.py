@@ -487,3 +487,5 @@ except:
 # Change on 2025-02-24 10:17:08: fix: Resolve critical bug in linting logic
 
 # Change on 2025-02-26 14:31:41: chore: Update dependencies and configuration files
+
+# Change on 2025-02-28 15:44:38: docs: Expand README with detailed usage examples
