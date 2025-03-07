@@ -491,3 +491,5 @@ except:
 # Change on 2025-02-28 15:44:38: docs: Expand README with detailed usage examples
 
 # Change on 2025-03-07 16:12:16: feat: Add new feature to improve code analysis accuracy
+
+# Change on 2025-03-07 16:41:25: docs: Expand README with detailed usage examples
