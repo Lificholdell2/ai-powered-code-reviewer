@@ -421,3 +421,5 @@ class CodeModel:
 # Change on 2025-02-21 10:34:46: build: Update CI/CD pipeline configurations
 
 # Change on 2025-02-25 13:21:43: perf: Improve efficiency of data processing routines
+
+# Change on 2025-03-12 13:30:49: docs: Expand README with detailed usage examples
