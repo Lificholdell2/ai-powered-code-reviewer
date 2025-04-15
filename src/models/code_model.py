@@ -435,3 +435,5 @@ class CodeModel:
 # Change on 2025-04-10 14:36:19: docs: Update inline comments and docstrings for clarity
 
 # Change on 2025-04-10 17:54:41: feat: Add new feature to improve code analysis accuracy
+
+# Change on 2025-04-15 14:31:05: docs: Expand README with detailed usage examples
