@@ -517,3 +517,5 @@ except:
 # Change on 2025-05-06 09:04:42: security: Patch potential vulnerability in input handling
 
 # Change on 2025-05-07 10:31:42: chore: Clean up temporary files and unused assets
+
+# Change on 2025-05-15 11:56:47: docs: Expand README with detailed usage examples
