@@ -463,3 +463,5 @@ class CodeModel:
 # Change on 2025-05-26 12:38:15: perf: Improve efficiency of data processing routines
 
 # Change on 2025-06-03 09:59:48: fix: Resolve critical bug in linting logic
+
+# Change on 2025-06-06 16:29:42: docs: Expand README with detailed usage examples
