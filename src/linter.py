@@ -553,3 +553,5 @@ class MyClass:
 # Change on 2025-06-12 11:30:31: style: Apply consistent code formatting across the project
 
 # Change on 2025-06-23 11:29:28: fix: Resolve critical bug in linting logic
+
+# Change on 2025-06-24 16:29:38: docs: Update inline comments and docstrings for clarity
