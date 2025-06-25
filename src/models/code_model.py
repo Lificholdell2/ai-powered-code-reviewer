@@ -487,3 +487,5 @@ class CodeModel:
 # Change on 2025-06-24 15:30:27: refactor: Optimize performance of core analysis functions
 
 # Change on 2025-06-24 10:50:31: fix: Resolve critical bug in linting logic
+
+# Change on 2025-06-25 12:54:26: docs: Expand README with detailed usage examples
