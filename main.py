@@ -532,3 +532,5 @@ if __name__ == "__main__":
 # Change on 2025-06-11 17:14:20: chore: Update dependencies and configuration files
 
 # Change on 2025-06-12 13:23:59: style: Apply consistent code formatting across the project
+
+# Change on 2025-06-25 16:09:36: docs: Expand README with detailed usage examples
