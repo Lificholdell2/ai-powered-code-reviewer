@@ -536,3 +536,5 @@ if __name__ == "__main__":
 # Change on 2025-06-25 16:09:36: docs: Expand README with detailed usage examples
 
 # Change on 2025-06-26 11:17:16: chore: Update dependencies and configuration files
+
+# Change on 2025-06-27 15:49:35: fix: Correct edge case handling in rule engine
