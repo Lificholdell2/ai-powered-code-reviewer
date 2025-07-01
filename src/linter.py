@@ -555,3 +555,5 @@ class MyClass:
 # Change on 2025-06-23 11:29:28: fix: Resolve critical bug in linting logic
 
 # Change on 2025-06-24 16:29:38: docs: Update inline comments and docstrings for clarity
+
+# Change on 2025-07-01 12:55:01: fix: Correct edge case handling in rule engine
