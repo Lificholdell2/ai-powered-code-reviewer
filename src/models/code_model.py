@@ -491,3 +491,5 @@ class CodeModel:
 # Change on 2025-06-25 12:54:26: docs: Expand README with detailed usage examples
 
 # Change on 2025-06-26 15:12:51: fix: Resolve critical bug in linting logic
+
+# Change on 2025-07-01 13:12:47: docs: Expand README with detailed usage examples
