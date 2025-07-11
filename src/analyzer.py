@@ -543,3 +543,5 @@ except:
 # Change on 2025-06-30 10:46:08: refactor: Optimize performance of core analysis functions
 
 # Change on 2025-07-01 10:35:12: chore: Clean up temporary files and unused assets
+
+# Change on 2025-07-11 11:42:15: docs: Expand README with detailed usage examples
