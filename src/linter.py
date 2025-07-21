@@ -565,3 +565,5 @@ class MyClass:
 # Change on 2025-07-16 15:55:25: perf: Improve efficiency of data processing routines
 
 # Change on 2025-07-17 14:47:07: chore: Update dependencies and configuration files
+
+# Change on 2025-07-21 10:08:54: docs: Expand README with detailed usage examples
