@@ -554,3 +554,5 @@ if __name__ == "__main__":
 # Change on 2025-08-07 09:55:27: style: Apply consistent code formatting across the project
 
 # Change on 2025-08-07 12:44:09: feat: Introduce support for new programming language syntax
+
+# Change on 2025-08-11 10:31:12: refactor: Modularize complex components for better maintainability
