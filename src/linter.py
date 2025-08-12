@@ -577,3 +577,5 @@ class MyClass:
 # Change on 2025-08-01 14:02:22: refactor: Modularize complex components for better maintainability
 
 # Change on 2025-08-06 12:00:40: test: Add comprehensive unit tests for new features
+
+# Change on 2025-08-12 11:10:48: docs: Expand README with detailed usage examples
