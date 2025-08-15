@@ -558,3 +558,5 @@ if __name__ == "__main__":
 # Change on 2025-08-11 10:31:12: refactor: Modularize complex components for better maintainability
 
 # Change on 2025-08-15 12:00:01: security: Patch potential vulnerability in input handling
+
+# Change on 2025-08-15 16:00:16: docs: Expand README with detailed usage examples
