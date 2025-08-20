@@ -581,3 +581,5 @@ class MyClass:
 # Change on 2025-08-12 11:10:48: docs: Expand README with detailed usage examples
 
 # Change on 2025-08-20 13:42:42: test: Add comprehensive unit tests for new features
+
+# Change on 2025-08-20 10:23:59: docs: Expand README with detailed usage examples
