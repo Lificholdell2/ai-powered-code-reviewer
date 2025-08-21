@@ -585,3 +585,5 @@ class MyClass:
 # Change on 2025-08-20 10:23:59: docs: Expand README with detailed usage examples
 
 # Change on 2025-08-21 13:48:14: feat: Introduce support for new programming language syntax
+
+# Change on 2025-08-21 17:49:17: docs: Expand README with detailed usage examples
