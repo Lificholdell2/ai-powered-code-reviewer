@@ -561,3 +561,5 @@ except:
 # Change on 2025-09-02 13:46:36: feat: Add new feature to improve code analysis accuracy
 
 # Change on 2025-09-03 10:38:19: refactor: Optimize performance of core analysis functions
+
+# Change on 2025-09-05 11:53:41: docs: Expand README with detailed usage examples
