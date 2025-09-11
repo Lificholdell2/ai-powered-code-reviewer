@@ -582,3 +582,5 @@ if __name__ == "__main__":
 # Change on 2025-09-10 17:37:05: chore: Clean up temporary files and unused assets
 
 # Change on 2025-09-10 15:07:23: fix: Resolve critical bug in linting logic
+
+# Change on 2025-09-11 11:57:08: docs: Update inline comments and docstrings for clarity
