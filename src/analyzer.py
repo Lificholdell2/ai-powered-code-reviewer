@@ -563,3 +563,5 @@ except:
 # Change on 2025-09-03 10:38:19: refactor: Optimize performance of core analysis functions
 
 # Change on 2025-09-05 11:53:41: docs: Expand README with detailed usage examples
+
+# Change on 2025-09-12 15:35:20: docs: Update inline comments and docstrings for clarity
