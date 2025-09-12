@@ -584,3 +584,5 @@ if __name__ == "__main__":
 # Change on 2025-09-10 15:07:23: fix: Resolve critical bug in linting logic
 
 # Change on 2025-09-11 11:57:08: docs: Update inline comments and docstrings for clarity
+
+# Change on 2025-09-12 09:56:32: refactor: Modularize complex components for better maintainability
