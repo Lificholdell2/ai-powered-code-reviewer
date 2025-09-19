@@ -590,3 +590,5 @@ if __name__ == "__main__":
 # Change on 2025-09-15 12:44:42: chore: Clean up temporary files and unused assets
 
 # Change on 2025-09-16 09:44:21: docs: Expand README with detailed usage examples
+
+# Change on 2025-09-19 10:12:23: refactor: Modularize complex components for better maintainability
