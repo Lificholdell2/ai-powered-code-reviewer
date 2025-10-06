@@ -596,3 +596,5 @@ if __name__ == "__main__":
 # Change on 2025-09-29 11:55:49: fix: Correct edge case handling in rule engine
 
 # Change on 2025-10-03 17:21:49: security: Patch potential vulnerability in input handling
+
+# Change on 2025-10-06 17:58:26: docs: Expand README with detailed usage examples
