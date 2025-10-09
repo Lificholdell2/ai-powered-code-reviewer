@@ -600,3 +600,5 @@ if __name__ == "__main__":
 # Change on 2025-10-06 17:58:26: docs: Expand README with detailed usage examples
 
 # Change on 2025-10-06 09:22:30: fix: Resolve critical bug in linting logic
+
+# Change on 2025-10-09 15:46:42: chore: Clean up temporary files and unused assets
