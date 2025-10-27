@@ -581,3 +581,5 @@ except:
 # Change on 2025-10-17 17:08:07: perf: Improve efficiency of data processing routines
 
 # Change on 2025-10-20 15:49:18: refactor: Modularize complex components for better maintainability
+
+# Change on 2025-10-27 17:22:34: docs: Update inline comments and docstrings for clarity
