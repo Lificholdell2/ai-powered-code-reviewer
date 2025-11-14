@@ -627,3 +627,5 @@ class MyClass:
 # Change on 2025-10-29 17:23:14: style: Apply consistent code formatting across the project
 
 # Change on 2025-11-12 16:20:53: security: Patch potential vulnerability in input handling
+
+# Change on 2025-11-14 14:01:43: docs: Expand README with detailed usage examples
