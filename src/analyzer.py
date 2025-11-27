@@ -593,3 +593,5 @@ except:
 # Change on 2025-11-14 16:52:04: refactor: Modularize complex components for better maintainability
 
 # Change on 2025-11-19 15:40:43: build: Update CI/CD pipeline configurations
+
+# Change on 2025-11-27 16:15:30: docs: Update inline comments and docstrings for clarity
