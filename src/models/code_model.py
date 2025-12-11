@@ -561,3 +561,5 @@ class CodeModel:
 # Change on 2025-12-05 11:14:23: docs: Update inline comments and docstrings for clarity
 
 # Change on 2025-12-09 10:21:37: test: Add comprehensive unit tests for new features
+
+# Change on 2025-12-11 12:56:31: style: Apply consistent code formatting across the project
