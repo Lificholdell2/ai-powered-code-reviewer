@@ -641,3 +641,5 @@ class MyClass:
 # Change on 2025-12-17 09:44:53: fix: Correct edge case handling in rule engine
 
 # Change on 2025-12-18 17:24:23: docs: Update inline comments and docstrings for clarity
+
+# Change on 2025-12-24 10:11:31: docs: Expand README with detailed usage examples
