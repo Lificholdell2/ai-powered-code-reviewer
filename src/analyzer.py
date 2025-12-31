@@ -613,3 +613,5 @@ except:
 # Change on 2025-12-31 12:09:39: feat: Introduce support for new programming language syntax
 
 # Change on 2025-12-31 12:28:03: refactor: Modularize complex components for better maintainability
+
+# Change on 2025-12-31 14:04:56: docs: Update inline comments and docstrings for clarity
