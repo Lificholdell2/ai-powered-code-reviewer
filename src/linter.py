@@ -647,3 +647,5 @@ class MyClass:
 # Change on 2026-01-08 17:13:31: chore: Update dependencies and configuration files
 
 # Change on 2026-01-12 17:59:40: refactor: Modularize complex components for better maintainability
+
+# Change on 2026-01-12 15:01:57: docs: Expand README with detailed usage examples
