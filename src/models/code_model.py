@@ -585,3 +585,5 @@ class CodeModel:
 # Change on 2026-02-04 13:14:12: style: Apply consistent code formatting across the project
 
 # Change on 2026-02-10 12:59:41: perf: Improve efficiency of data processing routines
+
+# Change on 2026-02-12 10:00:57: docs: Expand README with detailed usage examples
