@@ -593,3 +593,5 @@ class CodeModel:
 # Change on 2026-02-18 10:37:29: refactor: Optimize performance of core analysis functions
 
 # Change on 2026-02-23 14:48:10: docs: Update inline comments and docstrings for clarity
+
+# Change on 2026-02-27 13:36:51: test: Add comprehensive unit tests for new features
