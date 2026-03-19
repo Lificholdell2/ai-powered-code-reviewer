@@ -601,3 +601,5 @@ class CodeModel:
 # Change on 2026-03-05 13:17:02: test: Add comprehensive unit tests for new features
 
 # Change on 2026-03-09 14:46:07: fix: Resolve critical bug in linting logic
+
+# Change on 2026-03-19 12:24:29: docs: Update inline comments and docstrings for clarity
