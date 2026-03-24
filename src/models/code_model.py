@@ -607,3 +607,5 @@ class CodeModel:
 # Change on 2026-03-20 12:07:44: chore: Clean up temporary files and unused assets
 
 # Change on 2026-03-24 10:09:58: refactor: Optimize performance of core analysis functions
+
+# Change on 2026-03-24 16:04:59: docs: Expand README with detailed usage examples
