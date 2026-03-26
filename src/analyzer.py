@@ -645,3 +645,5 @@ except:
 # Change on 2026-03-17 09:14:12: build: Update CI/CD pipeline configurations
 
 # Change on 2026-03-25 09:43:19: style: Apply consistent code formatting across the project
+
+# Change on 2026-03-26 14:34:29: docs: Update inline comments and docstrings for clarity
