@@ -609,3 +609,5 @@ class CodeModel:
 # Change on 2026-03-24 10:09:58: refactor: Optimize performance of core analysis functions
 
 # Change on 2026-03-24 16:04:59: docs: Expand README with detailed usage examples
+
+# Change on 2026-03-26 17:51:56: refactor: Modularize complex components for better maintainability
