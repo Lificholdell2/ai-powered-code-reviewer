@@ -649,3 +649,5 @@ except:
 # Change on 2026-03-26 14:34:29: docs: Update inline comments and docstrings for clarity
 
 # Change on 2026-03-30 16:00:42: docs: Update inline comments and docstrings for clarity
+
+# Change on 2026-03-31 13:52:14: refactor: Optimize performance of core analysis functions
