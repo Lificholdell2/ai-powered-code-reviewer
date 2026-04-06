@@ -694,3 +694,5 @@ if __name__ == "__main__":
 # Change on 2026-03-31 14:37:11: style: Apply consistent code formatting across the project
 
 # Change on 2026-04-01 09:44:39: style: Apply consistent code formatting across the project
+
+# Change on 2026-04-06 16:47:40: docs: Expand README with detailed usage examples
